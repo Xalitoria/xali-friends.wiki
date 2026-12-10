@@ -1,23 +1,13 @@
-### Getting Started
-- [Home](Home)
-- [Installation](Installation)
-- [Configuration](Configuration)
+**XaliFriends**
 
-### Usage
-- [Commands and Permissions](Commands-and-Permissions)
-- [Menus and Resource Packs](Menus-and-Resource-Packs)
-- [Placeholders](Placeholders)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-friends/).
 
-### Administration & Operations
-- [Network and Migration](Network-and-Migration)
-- [Troubleshooting](Troubleshooting)
-
-### Developers
-- [Public API](Public-API)
-
-### Links
-- [Repository](https://github.com/Xalitoria/xali-friends)
-- [README](https://github.com/Xalitoria/xali-friends/blob/main/README.md)
-- [Resource Packs](https://github.com/Xalitoria/xali-friends-resourcepack)
-- [Releases](https://github.com/Xalitoria/xali-friends/releases)
-- [Issues](https://github.com/Xalitoria/xali-friends/issues)
+- [Overview](https://wiki.xalitoria.com/xali-friends/)
+- [Installation](https://wiki.xalitoria.com/xali-friends/installation/)
+- [Configuration](https://wiki.xalitoria.com/xali-friends/configuration/)
+- [Menus and Resource Packs](https://wiki.xalitoria.com/xali-friends/menus-and-resource-packs/)
+- [Network and Migration](https://wiki.xalitoria.com/xali-friends/network-and-migration/)
+- [Commands and Permissions](https://wiki.xalitoria.com/xali-friends/commands-and-permissions/)
+- [Placeholders](https://wiki.xalitoria.com/xali-friends/placeholders/)
+- [Public API](https://wiki.xalitoria.com/xali-friends/public-api/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-friends/troubleshooting/)

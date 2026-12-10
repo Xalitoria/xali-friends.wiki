@@ -1,1 +1,1 @@
-**XaliFriends** — [Repository](https://github.com/Xalitoria/xali-friends) · [README](https://github.com/Xalitoria/xali-friends/blob/main/README.md) · [Issues](https://github.com/Xalitoria/xali-friends/issues)
+Documentation has moved to **[wiki.xalitoria.com/xali-friends/](https://wiki.xalitoria.com/xali-friends/)** · [All Xalitoria Docs](https://wiki.xalitoria.com/)
